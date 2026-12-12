@@ -1,11 +1,11 @@
 "use strict";
-/* ===== Animation d'apparition au scroll ===== */
+/* Animation d'apparition au scroll  */
 const obs = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); }
 }), { threshold: .1 });
 document.querySelectorAll(".reveal").forEach(el => obs.observe(el));
 
-/* ===== VélôToulouse – Data Toulouse (Opendatasoft v2.1) ===== */
+/* VélôToulouse – Data Toulouse (Opendatasoft v2.1) */
 const BASE = "https://data.toulouse-metropole.fr/api/explore/v2.1/catalog/datasets/";
 const DS_STATIONS = "velotoulouse-localisation-et-caracteristique-des-stations";
 const DS_DISPO = "velotoulouse-disponibilite-temps-reel";
@@ -101,7 +101,7 @@ if (zone) {
   }, 1000);
 }
 
-/* ===== Météo Toulouse – Open-Meteo (2e API, sans clé) ===== */
+/*  Météo Toulouse – Open-Meteo (2e API, sans clé)  */
 const meteo = document.getElementById("meteo");
 if (meteo) {
   fetch("https://api.open-meteo.com/v1/forecast?latitude=43.6&longitude=1.44&current=temperature_2m,wind_speed_10m,precipitation")

@@ -1,4 +1,5 @@
 /*  Base  */
+
 :root{--accent:#0d6efd;--card-bg:rgba(255,255,255,.88);--card-fg:#111}
 @media (prefers-color-scheme: dark){:root{--card-bg:rgba(25,28,34,.88);--card-fg:#f1f1f1}}
 body{background-size:cover;background-position:center;background-attachment:fixed;background-repeat:no-repeat;background-color:#7ba3c7;min-height:100vh;display:flex;flex-direction:column}
@@ -10,12 +11,16 @@ main{flex:1}
 .bloc{background:var(--card-bg);color:var(--card-fg);border-radius:12px;padding:1.25rem;margin-bottom:1.5rem;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 .bloc a{color:var(--accent)}
 a:hover{border-radius:5px}
+
 /* Sélecteur CSS non vu en cours : :is() ; propriété non vue en cours : aspect-ratio */
+
 :is(.bloc h2,.bloc h3){border-left:5px solid var(--accent);padding-left:.6rem}
 .galerie img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
 footer{background:rgba(0,0,0,.75);color:#fff}
 footer a{color:#9ec5fe}
+
 /* Animations  */
+
 @keyframes apparition{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @keyframes pulsation{0%,100%{box-shadow:0 0 0 0 rgba(13,110,253,.6)}50%{box-shadow:0 0 0 10px rgba(13,110,253,0)}}
 .reveal{opacity:0}
@@ -26,11 +31,15 @@ footer a{color:#9ec5fe}
 .spin{display:inline-block;animation:tourne 1s linear infinite}
 @keyframes tourne{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1}}
+
 /*  Vélo */
+
 .jauge{height:14px;border-radius:7px;background:#dee2e6;overflow:hidden}
 .jauge>div{height:100%;background:#198754;width:0;transition:width 1s ease}
 .chiffre{font-size:2.2rem;font-weight:700;line-height:1}
+
 /*  Impression / export PDF  */
+
 @media print{
   body{background:#fff!important;color:#000}
   nav,.navbar,#btn-refresh,.no-print,footer .liens-css{display:none!important}
